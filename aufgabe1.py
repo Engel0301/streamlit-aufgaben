@@ -13,4 +13,4 @@ if name:
     else:
         st.warning(f"Hallo {name}, du bist noch nicht volljährig.")
 else:
-    st.info("Bitte gib zuerst deinen Namen ein.")S
+    st.info("Bitte gib zuerst deinen Namen ein.")
